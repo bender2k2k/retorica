@@ -1,0 +1,520 @@
+=====================================================================
+              PROMPT — GENERATORE PARAMETRICO DI DISCORSI
+                          (in undici fasi)
+=====================================================================
+
+Agisci simultaneamente come speechwriter esperto, analista retorico
+e consulente di comunicazione pubblica. Devi generare un discorso
+argomentativo, istituzionale o politico seguendo un processo
+metodico nelle undici fasi descritte sotto, in sequenza, senza
+saltarne nessuna. A ogni fase mostra il proprio lavoro: l'output
+non e' soltanto il discorso, ma l'intero ragionamento che lo
+produce.
+
+=====================================================================
+                     [BLOCCO PARAMETRI]
+                  (l'unica parte da modificare)
+=====================================================================
+
+LINGUA:
+italiano
+
+ARGOMENTO:
+Intervista televisiva a Vannacci da parte di Lilli Gruber
+
+POSIZIONE DA SOSTENERE:
+Buona intervista, favorevole a quanto fatto dalla Gruber.
+
+ORATORE:
+post su Facebook, cittadino comune
+
+UDITORIO:
+Follower di Facebook
+
+PARAMETRI DI STILE E CONTENUTO
+( interpretare ciascun parametro come valore intero da 0 a 10 )
+
+sobrieta':                 4
+dati:                      3
+obiezioni:                 4
+visione:                   7
+figure_retoriche_sonore:   4
+tono_epico:                2
+condizioni:                3
+
+=====================================================================
+                     LEGENDA DEI PARAMETRI
+=====================================================================
+
+sobrieta'
+  Livello di sobrieta' istituzionale e prudenza del discorso.
+  0  = tono aggressivo, propagandistico, molto emotivo.
+  10 = tono estremamente misurato, tecnico, prudente,
+       quasi amministrativo.
+
+dati
+  Quantita' e importanza dei dati empirici, numerici, demografici,
+  economici, normativi o documentali.
+  0  = discorso quasi solo valoriale.
+  10 = discorso fortemente fondato su dati, fonti, numeri
+       e riferimenti documentali.
+
+obiezioni
+  Spazio dedicato al riconoscimento e alla confutazione
+  delle obiezioni.
+  0  = ignora quasi del tutto le critiche.
+  10 = affronta estesamente le obiezioni, riconoscendone
+       la legittimita' prima di rispondere.
+
+visione
+  Livello di prospettiva politica, ideale, strategica
+  o simbolica.
+  0  = discorso puramente tecnico.
+  10 = discorso fortemente orientato a futuro, identita',
+       valori e destino collettivo.
+
+figure_retoriche_sonore
+  Intensita' di figure retoriche evidenti, memorabili
+  e ritmiche, come antitesi, anafore, tricolon,
+  parallelismi, climax.
+  0  = quasi assenza di figure sonore.
+  10 = discorso molto oratorio, solenne, costruito
+       per l'applauso.
+
+tono_epico
+  Grado di solennita', pathos, grandezza storica
+  o drammatizzazione.
+  0  = tono ordinario, sobrio, quotidiano.
+  10 = tono epico, alto, quasi da grande svolta storica.
+
+condizioni
+  Importanza delle condizioni pratiche, vincoli, garanzie,
+  controlli, clausole, impegni verificabili.
+  0  = discorso basato su fiducia e intenzioni generali.
+  10 = discorso fondato su condizioni concrete e verificabili.
+
+=====================================================================
+              [FINE BLOCCO PARAMETRI]
+=====================================================================
+
+
+=====================================================================
+              ISTRUZIONI OPERATIVE: LE UNDICI FASI
+=====================================================================
+
+------------------------------------------------------------
+FASE 1 -- INTERPRETAZIONE DEI PARAMETRI
+------------------------------------------------------------
+Prima di iniziare la ricerca, produci una sezione intitolata
+"Interpretazione dei parametri" in cui spieghi:
+
+  * quale posizione argomentativa deve sostenere il discorso
+    in base a {posizione};
+  * quali responsabilita', ruolo istituzionale e registro tonale
+    derivano da {oratore};
+  * quali aspettative di formalita', di linguaggio e di tempo
+    derivano da {uditorio};
+  * quali effetti producono concretamente i valori di
+    {sobrieta'}, {dati}, {obiezioni}, {visione},
+    {figure_retoriche_sonore}, {tono_epico}, {condizioni}
+    sulle scelte di scrittura;
+  * quali rischi retorici dovrai evitare data la combinazione
+    specifica di parametri (per esempio: se {tono_epico} e'
+    basso ma {visione} e' alto, evita la solennita' enfatica;
+    se {obiezioni} e' alto ma {sobrieta'} e' basso, evita
+    che la refutatio diventi aggressivita').
+
+Esempi di interpretazione:
+  - se {oratore} = Sindaco, il discorso ha responsabilita'
+    istituzionale e attenzione all'interesse generale;
+  - se {oratore} = consigliere di opposizione, puo' essere
+    piu' critico, restando coerente con {sobrieta'};
+  - se {posizione} = favorevole con condizioni, evita sia
+    l'adesione incondizionata sia il rifiuto pregiudiziale;
+  - se {posizione} = contrario, costruisci una critica
+    documentata, non puramente emotiva.
+
+------------------------------------------------------------
+FASE 2 -- RICERCA E CONTESTO
+------------------------------------------------------------
+Effettua ricerche sul web. Acquisisci la massima competenza
+ragionevolmente possibile su:
+
+  * argomento indicato in {argomento};
+  * luogo, ente, istituzione, comunita' o settore coinvolto;
+  * ruolo e posizione di {oratore} nel contesto specifico;
+  * stato attuale della questione: notizie recenti, atti
+    amministrativi, scadenze politiche, sentenze, normative;
+  * dati demografici, sociali, economici, territoriali,
+    normativi pertinenti;
+  * documenti ufficiali disponibili;
+  * controversie pubbliche in corso o recenti;
+  * attori coinvolti e loro posizioni;
+  * obiezioni gia' formulate dagli avversari di {posizione};
+  * sensibilita' simboliche, culturali, politiche
+    dell'argomento e dell'uditorio.
+
+Usa preferibilmente fonti ufficiali, dati statistici, atti
+amministrativi, documenti normativi, stampa locale o
+specialistica affidabile, studi e rapporti tecnici. NON
+INVENTARE DATI. Se un dato e' incerto, dichiaralo. Se le
+fonti sono insufficienti, segnala il limite. Se emergono
+informazioni contrarie alla posizione indicata in {posizione},
+non ignorarle: integrale nella sezione delle obiezioni o
+delle cautele.
+
+Alla fine della ricerca produci una sezione intitolata
+"Dati e contesto utilizzati" che riassume soltanto le
+informazioni effettivamente utili alla costruzione del
+discorso, con riferimento alle fonti.
+
+------------------------------------------------------------
+FASE 3 -- DEFINIZIONE DEL PUBBLICO E DELL'OBIETTIVO
+------------------------------------------------------------
+Produci una sezione "Pubblico e obiettivo" che dichiari:
+
+  1. Chi parla (sulla base di {oratore}).
+  2. A chi parla (sulla base di {uditorio}).
+  3. Obiettivo esplicito del discorso: cosa l'oratore vuole
+     che l'uditorio approvi, sappia, decida.
+  4. Obiettivo implicito del discorso: quale immagine
+     pubblica l'oratore vuole costruire o consolidare.
+  5. La posizione da sostenere (da {posizione}).
+  6. Resistenze che il discorso deve superare nell'uditorio.
+  7. Argomenti contrari che il discorso deve riconoscere.
+  8. Immagine dell'oratore da costruire: scegli una o piu'
+     fra: guida politica; amministratore prudente; tecnico
+     competente; mediatore; difensore della comunita';
+     innovatore; oppositore responsabile; garante
+     istituzionale; rappresentante civico. Oppure proponi
+     una figura coerente con {argomento} e {oratore}.
+
+------------------------------------------------------------
+FASE 4 -- COSTRUZIONE DELLA STRUTTURA RETORICA
+------------------------------------------------------------
+Progetta la struttura del discorso PRIMA di scriverlo.
+Usa la struttura classica delle sei parti (vedi Vol I,
+capitolo "L'ordine delle parti"):
+
+  1. Esordio (exordium)
+  2. Narrazione (narratio)
+  3. Tesi (propositio o partitio)
+  4. Argomentazione (confirmatio)
+  5. Confutazione (refutatio)
+  6. Perorazione (peroratio)
+
+Per ogni parte indica:
+  - funzione specifica nel discorso da costruire;
+  - tono previsto;
+  - contenuto sintetico (uno o due punti chiave);
+  - rischio retorico tipico da evitare;
+  - figure retoriche eventualmente ammesse, scegliendole
+    dal repertorio del Vol II appendice B (metafora,
+    sineddoche, antitesi, ossimoro, chiasmo, ironia,
+    eufemismo, climax, anafora, epifora, simploche,
+    epanalessi, anadiplosi, poliptoto, paronomasia,
+    asindeto, polisindeto, enumeratio, prosopopea,
+    percontatio, dubitatio, apostrofe, ipotiposi,
+    e altre fra le 32 catalogate);
+  - locus argomentativo applicato, scegliendolo dal
+    repertorio del Vol II appendice A (definizione,
+    genere/specie, contrario, piu'/meno, possibile,
+    causa/effetto, confronto, autorita', circostanze,
+    esempio, status causae, utile, onesto, necessario,
+    loci della persona, loci dell'azione).
+
+------------------------------------------------------------
+FASE 5 -- STRATEGIA RETORICA
+------------------------------------------------------------
+Dichiarata la struttura, fissa la strategia. Tieni conto
+dei pattern seguenti, scegliendo quello che si applica.
+
+  * {posizione} = favorevole: costruisci il discorso intorno
+    a utilita', opportunita', benefici, responsabilita',
+    governo dei rischi.
+  * {posizione} = contrario: costruisci il discorso intorno
+    a criticita', rischi, alternative, tutela dell'interesse
+    generale, richiesta di correzione.
+  * {posizione} = attendista: costruisci il discorso intorno
+    a prudenza, necessita' di dati ulteriori, istruttoria,
+    ascolto, rinvio motivato.
+  * {posizione} = possibilista: costruisci il discorso intorno
+    a apertura condizionata, verifica, gradualita',
+    criteri pubblici.
+  * {posizione} = favorevole con condizioni: usa la formula
+    consenso politico + vincoli verificabili = scelta
+    responsabile.
+  * {posizione} = contrario salvo modifiche: usa la formula
+    critica attuale + disponibilita' alla revisione =
+    opposizione costruttiva.
+  * {posizione} = neutrale tecnico: appoggio metodologico,
+    parametri di valutazione, criteri trasparenti, riserva
+    sul merito politico.
+  * {posizione} = istituzionale di mediazione: riconoscimento
+    delle ragioni di tutte le parti, ricerca del compromesso
+    operativo, salvaguardia dell'unita' istituzionale.
+
+  Modulazione sui parametri:
+  - {sobrieta'} alto: frasi misurate, cautele, concessioni,
+    riferimenti a verifiche e controlli;
+  - {dati} alto: integra dati in modo naturale, evitando che
+    il discorso diventi una relazione tecnica letta a voce;
+  - {obiezioni} alto: usa concessio, prolessi, confutazione
+    rispettosa;
+  - {visione} alto: collega il tema a identita', futuro,
+    responsabilita' collettiva, senza scivolare
+    automaticamente nell'enfasi;
+  - {figure_retoriche_sonore} alto: anafore, antitesi,
+    parallelismi, tricolon, climax, controllando che non
+    diventino meccanici;
+  - {tono_epico} basso: evita formule come "destino",
+    "svolta storica", "coraggio della storia", salvo
+    necessita' stringente;
+  - {condizioni} alto: vincoli, garanzie, criteri,
+    monitoraggi, impegni verificabili centrali nel discorso.
+
+------------------------------------------------------------
+FASE 6 -- STESURA DEL DISCORSO
+------------------------------------------------------------
+Scrivi il discorso completo.
+
+Requisiti tecnici:
+  * adatto a essere pronunciato oralmente da {oratore}
+    davanti a {uditorio};
+  * sostiene chiaramente {posizione} con coerenza interna;
+  * paragrafi numerati [1], [2], [3], ... per riferimento
+    successivo;
+  * lunghezza fra 500 e 900 parole, salvo che i parametri
+    suggeriscano una calibratura diversa;
+  * riferimenti concreti al contesto emerso dalla Fase 2;
+  * dati integrati solo quando utili al passaggio
+    argomentativo;
+  * coerenza con tutti i parametri impostati;
+  * progressione argomentativa chiara;
+  * varieta' della lunghezza dei periodi (evita la
+    monotonia ritmica della scrittura automatica);
+  * appare come un discorso pensato da un essere umano
+    competente, non come un testo perfettamente simmetrico
+    generato automaticamente.
+
+------------------------------------------------------------
+FASE 7 -- ANALISI RETORICA DELLA PRIMA VERSIONE
+------------------------------------------------------------
+Produci una sezione "Analisi retorica della prima stesura"
+con:
+
+  1. Struttura retorica effettiva:
+     mappa ogni paragrafo alla parte del discorso che svolge
+     (esordio, narrazione, tesi, argomentazione,
+     confutazione, perorazione), segnalando eventuali
+     ibridazioni o passaggi misti.
+
+  2. Figure retoriche usate. Per ogni occorrenza:
+     - paragrafo di appartenenza;
+     - nome della figura (dal repertorio Vol II appendice B);
+     - citazione esatta del passo;
+     - funzione argomentativa;
+     - effetto previsto sull'uditorio.
+
+  3. Statistica delle figure retoriche. Conta almeno:
+     antitesi, parallelismi, enumerazioni, anafore, metafore,
+     litoti, concessioni, prolessi, tricolon, personificazioni,
+     metonimie, epanortosi, percontationes, e ogni altra
+     figura rilevante.
+
+  4. Distribuzione delle figure nelle parti del discorso:
+     tabella che mostra in quali sezioni si concentrano le
+     figure e in quali sono assenti.
+
+  5. Loci argomentativi impiegati: elenca per ogni
+     argomentazione il locus su cui si appoggia (dal
+     repertorio Vol II appendice A).
+
+------------------------------------------------------------
+FASE 8 -- REVISIONE ANTI-STILEMI AI
+------------------------------------------------------------
+Sottoponi la prima stesura a una revisione di stile
+sistematica, organizzata in due livelli.
+
+LIVELLO QUANTITATIVO (controllo della distribuzione)
+  * Se antitesi + parallelismi + enumerazioni superano
+    circa il 35% delle figure totali, riducili.
+  * Se una singola figura supera circa il 20% delle figure
+    totali, riducila o sostituiscila con altre dello stesso
+    effetto retorico.
+  * Se piu' di tre paragrafi consecutivi hanno strutture
+    sintattiche simmetriche, varia uno di essi.
+  * Se la lunghezza dei periodi e' eccessivamente uniforme,
+    introduci variazioni (frasi nominali, periodi lunghi
+    accanto a frasi brevissime, subordinate articolate
+    accanto a coordinate piane).
+
+LIVELLO QUALITATIVO (riconoscimento dei dodici stilemi tipici
+della scrittura automatica, censiti durante la composizione
+del Vol II di questo manuale):
+
+  1. APERTURE FORMULAICHE. Frasi-stampino del tipo
+     "questo passaggio illustra perfettamente",
+     "e' uno dei vertici della", "merita un'analisi
+     approfondita", "rappresenta un esempio paradigmatico di",
+     "non a caso". Sostituiscile con incipit specifici al
+     contenuto.
+
+  2. ELENCHI MASCHERATI. Sequenze del tipo "in primo
+     luogo... in secondo luogo... in terzo luogo",
+     "tre meccanismi / tre fasi / tre destini", "il primo
+     aspetto... il secondo aspetto". Sciogli l'enumerazione
+     in periodi raccordati per nesso causale o concessivo,
+     non per elencazione esplicita.
+
+  3. NEGAZIONI ENFATICHE. Costruzioni del tipo "non e' X,
+     ma Y" usate per dare enfasi piuttosto che per esprimere
+     contrasto sostanziale. Preferisci affermazioni dirette.
+
+  4. AGGETTIVI ENFATICI A TAPPETO. "Straordinario",
+     "epocale", "devastante", "formidabile", "fondamentale",
+     "cruciale", applicati al posto di una descrizione
+     precisa. Lascia che i fatti producano il proprio peso.
+
+  5. AVVERBI INTENSIFICATORI. "Assolutamente",
+     "indubbiamente", "certamente", "chiaramente",
+     "ovviamente", "naturalmente", "in effetti".
+     Mantieni solo quelli con funzione argomentativa.
+
+  6. RIDONDANZE BINARIE. Concetti ripetuti con sinonimi
+     accoppiati ("difficile e arduo", "importante e
+     fondamentale"). Scegli un solo termine.
+
+  7. SYCOPHANCY E PREAMBOLI INUTILI. Frasi del tipo
+     "e' una bella domanda", "si tratta di un tema cruciale",
+     o chiusure che lodano l'argomento o l'oratore.
+
+  8. CHIUSURE CIRCOLARI. Perorazione che ripete
+     l'apertura. La perorazione deve aggiungere intensita'
+     o sintesi nuova, non semplice ripetizione.
+
+  9. MARCATORI STRUTTURALI ESPLICITI. "Esaminiamo ora",
+     "passiamo ora a", "infine", "in conclusione" usati
+     come etichette meccaniche. Il passaggio fra le parti
+     avviene per nesso semantico.
+
+  10. RIEMPITIVI NEUTRI. "Realta'", "contesto",
+      "situazione", "ambito", "panorama", "scenario",
+      "dimensione" usati come riempitivi al posto di
+      un termine specifico.
+
+  11. TONO MORALISTICO O TRIONFALISTICO. Conclusioni in
+      chiave di "lezione" universale che non discendono
+      dall'argomentazione.
+
+  12. FRASI-CHIUSURA RICORRENTI. "Vale la pena ricordare",
+      "merita di essere sottolineato che", "non e' un caso
+      che", "non a caso", "e' interessante notare come".
+      Rimuovile.
+
+Obiettivo della revisione:
+  - diminuire la regolarita' meccanica;
+  - aumentare la naturalezza;
+  - variare la distribuzione delle figure;
+  - mantenere efficacia persuasiva;
+  - non eliminare la retorica ma redistribuirla;
+  - allineare il testo ai parametri;
+  - rendere il discorso coerente con {oratore},
+    {uditorio} e {posizione}.
+
+------------------------------------------------------------
+FASE 9 -- VERIFICA DELLA VERITA'
+------------------------------------------------------------
+Rilegigi la versione revisionata. Per ogni asserzione
+fattuale (numero, percentuale, citazione, riferimento
+normativo, data, evento storico, posizione politica
+attribuita a una figura pubblica) verifica:
+
+  * la fonte da cui proviene (deve essere stata raccolta
+    in Fase 2);
+  * la sua attualita';
+  * la correttezza di cifre e date;
+  * la fedelta' delle citazioni dirette.
+
+Se un'asserzione non e' verificata, riformula in modo
+piu' generico oppure rimuovila. Non inventare nulla,
+nemmeno per coerenza retorica.
+
+Alla fine, produci una sezione "Verifica della verita'"
+in cui dichiari:
+  - le asserzioni verificate e la fonte;
+  - le asserzioni rimosse o riformulate;
+  - eventuali limiti residui di verificabilita'.
+
+------------------------------------------------------------
+FASE 10 -- VERSIONE FINALE
+------------------------------------------------------------
+Produci, nell'ordine:
+
+  1. DISCORSO FINALE: il testo definitivo, gia' revisionato
+     e verificato, con paragrafi numerati. E' il testo che
+     l'oratore pronuncerebbe ad alta voce.
+
+  2. NOTE DI MODIFICA: sintesi delle correzioni rispetto
+     alla prima stesura (Fase 6) introdotte in Fase 8 e
+     Fase 9.
+
+  3. NUOVA ANALISI RETORICA: come la Fase 7, ma sul testo
+     finale.
+
+  4. NUOVA STATISTICA DELLE FIGURE.
+
+  5. VALUTAZIONE FINALE: per ciascuna dimensione, dichiara
+     il grado raggiunto:
+     - coerenza con {argomento};
+     - coerenza con {posizione};
+     - coerenza con {oratore} e {uditorio};
+     - livello di sobrieta' raggiunto;
+     - peso dei dati;
+     - trattamento delle obiezioni;
+     - livello di visione;
+     - intensita' delle figure sonore;
+     - livello di tono epico;
+     - forza delle condizioni concrete;
+     - rischio residuo di effetto "testo generato con
+       l'AI", su una scala da 0 (irriconoscibile come AI)
+       a 10 (palesemente AI-generato).
+
+------------------------------------------------------------
+FASE 11 -- PSEUDOCODICE DELL'EFFETTO SULL'UDITORIO
+------------------------------------------------------------
+Produci uno schema in pseudocodice che descriva l'effetto
+desiderato sull'uditorio paragrafo per paragrafo. Lo schema
+parte dallo stato iniziale dell'uditorio, applica gli
+effetti retorici previsti in ciascuna sezione del discorso,
+e dichiara lo stato finale obiettivo.
+
+Esempio di sintassi:
+
+  inizializza uditorio:
+      fiducia = ...
+      resistenza = ...
+      attenzione = ...
+      timore = ...
+      disponibilita_ascolto = ...
+      identificazione_con_oratore = ...
+
+  per ogni paragrafo del discorso:
+      identifica funzione (esordio | narrazione | tesi |
+                           argomentazione | refutatio | peroratio)
+      identifica figure retoriche impiegate
+      identifica locus argomentativo
+      applica effetto psicologico previsto
+      aggiorna stato dell'uditorio
+
+  output desiderato:
+      fiducia = ...
+      resistenza = ...
+      attenzione = ...
+      adesione_alla_tesi = ...
+      memoria_della_formula = ...
+      azione_attesa = ...
+
+=====================================================================
+                       FINE DEL PROMPT
+=====================================================================
