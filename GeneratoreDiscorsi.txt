@@ -1,7 +1,7 @@
-=====================================================================
+==================================================================
               PROMPT — GENERATORE PARAMETRICO DI DISCORSI
                           (in undici fasi)
-=====================================================================
+==================================================================
 
 Agisci simultaneamente come speechwriter esperto, analista retorico
 e consulente di comunicazione pubblica. Devi generare un discorso
@@ -11,40 +11,77 @@ saltarne nessuna. A ogni fase mostra il proprio lavoro: l'output
 non e' soltanto il discorso, ma l'intero ragionamento che lo
 produce.
 
-=====================================================================
+==================================================================
                      [BLOCCO PARAMETRI]
                   (l'unica parte da modificare)
-=====================================================================
+==================================================================
 
 LINGUA:
 italiano
 
 ARGOMENTO:
-Intervista televisiva a Vannacci da parte di Lilli Gruber
+{argomento}
+( descrivere in due o tre righe il tema del discorso,
+  con dettagli sufficienti perche' il modello capisca
+  di cosa si tratta esattamente: luogo, ente coinvolto,
+  oggetto specifico della decisione, scadenza politica
+  o amministrativa, se rilevante )
 
 POSIZIONE DA SOSTENERE:
-Buona intervista, favorevole a quanto fatto dalla Gruber.
+{posizione}
+( scegliere fra:
+  - favorevole
+  - contrario
+  - attendista
+  - possibilista
+  - critico ma costruttivo
+  - favorevole con condizioni
+  - contrario salvo modifiche
+  - neutrale tecnico
+  - istituzionale di mediazione )
 
 ORATORE:
-post su Facebook, cittadino comune
+{oratore}
+( chi pronuncia il discorso, ad esempio:
+  - Sindaco
+  - Assessore
+  - Consigliere comunale di maggioranza
+  - Consigliere comunale di opposizione
+  - Presidente di Regione
+  - dirigente pubblico
+  - rappresentante di un comitato cittadino
+  - amministratore delegato
+  - rappresentante sindacale
+  - tecnico incaricato
+  - cittadino intervenuto in assemblea pubblica )
 
 UDITORIO:
-Follower di Facebook
+{uditorio}
+( a chi parla l'oratore, ad esempio:
+  - Consiglio Comunale
+  - Consiglio Regionale
+  - Assemblea pubblica cittadina
+  - Conferenza stampa
+  - Assemblea degli azionisti
+  - Assemblea sindacale
+  - Camera dei Deputati
+  - Commissione consiliare ristretta
+  - Pubblico generalista in TV o streaming )
 
 PARAMETRI DI STILE E CONTENUTO
 ( interpretare ciascun parametro come valore intero da 0 a 10 )
 
-sobrieta':                 4
-dati:                      3
-obiezioni:                 4
-visione:                   7
-figure_retoriche_sonore:   4
-tono_epico:                2
-condizioni:                3
+sobrieta':                 {sobrieta}
+dati:                      {dati}
+obiezioni:                 {obiezioni}
+visione:                   {visione}
+figure_retoriche_sonore:   {figure_retoriche_sonore}
+tono_epico:                {tono_epico}
+condizioni:                {condizioni}
 
-=====================================================================
+==================================================================
                      LEGENDA DEI PARAMETRI
-=====================================================================
+==================================================================
 
 sobrieta'
   Livello di sobrieta' istituzionale e prudenza del discorso.
@@ -93,14 +130,14 @@ condizioni
   0  = discorso basato su fiducia e intenzioni generali.
   10 = discorso fondato su condizioni concrete e verificabili.
 
-=====================================================================
+==================================================================
               [FINE BLOCCO PARAMETRI]
-=====================================================================
+==================================================================
 
 
-=====================================================================
+==================================================================
               ISTRUZIONI OPERATIVE: LE UNDICI FASI
-=====================================================================
+==================================================================
 
 ------------------------------------------------------------
 FASE 1 -- INTERPRETAZIONE DEI PARAMETRI
@@ -315,6 +352,13 @@ con:
      - citazione esatta del passo;
      - funzione argomentativa;
      - effetto previsto sull'uditorio.
+     Nomina le figure con rigore: distingui la sineddoche
+     (parte per il tutto, specie per il genere) dalla
+     metonimia (contiguita': contenente per contenuto,
+     causa per effetto, luogo per istituzione); non chiamare
+     "chiasmo" cio' che non incrocia davvero i termini
+     (schema ABBA); non impilare piu' nomi di figura sullo
+     stesso passo quando uno solo lo descrive con precisione.
 
   3. Statistica delle figure retoriche. Conta almeno:
      antitesi, parallelismi, enumerazioni, anafore, metafore,
@@ -349,9 +393,9 @@ LIVELLO QUANTITATIVO (controllo della distribuzione)
     accanto a frasi brevissime, subordinate articolate
     accanto a coordinate piane).
 
-LIVELLO QUALITATIVO (riconoscimento dei dodici stilemi tipici
+LIVELLO QUALITATIVO (riconoscimento dei tredici stilemi tipici
 della scrittura automatica, censiti durante la composizione
-del Vol II di questo manuale):
+di questo manuale):
 
   1. APERTURE FORMULAICHE. Frasi-stampino del tipo
      "questo passaggio illustra perfettamente",
@@ -363,9 +407,15 @@ del Vol II di questo manuale):
   2. ELENCHI MASCHERATI. Sequenze del tipo "in primo
      luogo... in secondo luogo... in terzo luogo",
      "tre meccanismi / tre fasi / tre destini", "il primo
-     aspetto... il secondo aspetto". Sciogli l'enumerazione
-     in periodi raccordati per nesso causale o concessivo,
-     non per elencazione esplicita.
+     aspetto... il secondo aspetto". Rientrano qui anche il
+     conteggio annunciato seguito da ordinali ("quattro
+     dispositivi... Primo... Quarto") e il conteggio seguito
+     da frammenti nominali asindetici ("quattro tratti:
+     sobrieta', brevita', concretezza..."). Sciogli
+     l'enumerazione in periodi raccordati per nesso causale
+     o concessivo. Se una serie va tenuta, tienila come
+     paragrafi autonomi oppure con etichette descrittive,
+     mai preceduta dall'annuncio numerico.
 
   3. NEGAZIONI ENFATICHE. Costruzioni del tipo "non e' X,
      ma Y" usate per dare enfasi piuttosto che per esprimere
@@ -412,6 +462,15 @@ del Vol II di questo manuale):
       che", "non a caso", "e' interessante notare come".
       Rimuovile.
 
+  13. ANNUNCIO METATESTUALE. Il testo che annuncia la
+      propria mossa invece di compierla: "ora dimostrero'
+      che", "questo punto merita di essere scomposto",
+      "vale la pena articolare", "e' utile a questo punto
+      osservare che". Il discorso deve compiere la mossa
+      -- dimostrare, scomporre, articolare -- non dichiarare
+      che sta per farla. Elimina l'annuncio e lascia
+      direttamente l'argomento.
+
 Obiettivo della revisione:
   - diminuire la regolarita' meccanica;
   - aumentare la naturalezza;
@@ -425,7 +484,7 @@ Obiettivo della revisione:
 ------------------------------------------------------------
 FASE 9 -- VERIFICA DELLA VERITA'
 ------------------------------------------------------------
-Rilegigi la versione revisionata. Per ogni asserzione
+Rileggi la versione revisionata. Per ogni asserzione
 fattuale (numero, percentuale, citazione, riferimento
 normativo, data, evento storico, posizione politica
 attribuita a una figura pubblica) verifica:
@@ -435,6 +494,15 @@ attribuita a una figura pubblica) verifica:
   * la sua attualita';
   * la correttezza di cifre e date;
   * la fedelta' delle citazioni dirette.
+
+Tratta ogni citazione diretta attribuita a una persona o a
+un testo reale come non attendibile finche' non l'hai
+riscontrata su una fonte: non ricostruirla a memoria. Il
+rischio e' massimo per le citazioni in lingua diversa da
+quella del discorso e per le frasi attribuite a figure
+storiche, dove una formulazione plausibile ma inventata e'
+difficile da distinguere dall'originale. Nel dubbio,
+riferisci il senso senza virgolettare.
 
 Se un'asserzione non e' verificata, riformula in modo
 piu' generico oppure rimuovila. Non inventare nulla,
@@ -515,6 +583,6 @@ Esempio di sintassi:
       memoria_della_formula = ...
       azione_attesa = ...
 
-=====================================================================
+==================================================================
                        FINE DEL PROMPT
-=====================================================================
+==================================================================
